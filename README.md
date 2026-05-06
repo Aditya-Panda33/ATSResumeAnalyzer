@@ -22,8 +22,8 @@ A full-stack Web Application that utilizes the Google Gemini API to analyze, sco
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/ats-resume-analyzer.git
-cd ats-resume-analyzer
+git clone https://github.com/Aditya-Panda33/ATSResumeAnalyzer.git
+cd ATSResumeAnalyzer
 ```
 
 ### 2. Set up the Environment
@@ -54,5 +54,3 @@ We have provided convenient batch scripts for Windows to set everything up insta
 ## Troubleshooting
 - **404 Model Not Found / API Errors**: Ensure you are using a valid Gemini API key and that the `google-genai` library is installed. Run the `test_models.bat` script to see which models your API key has access to.
 
-## License
-MIT License
